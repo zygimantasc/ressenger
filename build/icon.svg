@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="messengerGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00B2FF"/>
+      <stop offset="28%" stop-color="#006AFF"/>
+      <stop offset="55%" stop-color="#A033FF"/>
+      <stop offset="80%" stop-color="#FF5280"/>
+      <stop offset="100%" stop-color="#FF7061"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded-square plate, so the icon reads as a Mac app rather than a
+       floating glyph. Apple sizes Dock icon artwork to an 824px box inside a
+       1024px canvas; going full-bleed would make this look oversized next to
+       every other icon in the Dock. -->
+  <rect x="100" y="100" width="824" height="824" rx="185" ry="185" fill="url(#messengerGradient)"/>
+
+  <!-- Speech bubble with the lightning bolt, drawn in the original 36x36
+       grid and scaled up to sit centred on the plate. The bolt is a knockout,
+       so the gradient shows through it. -->
+  <g transform="translate(270.5 270.5) scale(13.4167)" fill="#FFFFFF">
+    <path d="M18 0C8.06 0 0 7.47 0 17.19c0 5.54 2.62 10.48 6.71 13.71V36l6.14-3.37c1.64.45 3.37.7 5.15.7 9.94 0 18-7.47 18-17.19S27.94 0 18 0zm1.79 23.14l-4.58-4.89-8.94 4.89L15.1 12.9l4.69 4.89 8.83-4.89-8.83 10.24z"/>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+{
+  "name": "ressenger",
+  "productName": "Ressenger",
+  "version": "1.0.0",
+  "description": "A minimal macOS desktop app for Messenger",
+  "license": "MIT",
+  "repository": "zygimantasc/ressenger",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "icon": "electron scripts/make-icon.js",
+    "dist": "electron-builder --mac --arm64"
+  },
+  "devDependencies": {
+    "electron": "^43.4.0",
+    "electron-builder": "^26.15.3"
+  },
+  "build": {
+    "appId": "com.zygimantasc.ressenger",
+    "productName": "Ressenger",
+    "files": [
+      "src/**/*"
+    ],
+    "mac": {
+      "category": "public.app-category.social-networking",
+      "icon": "build/icon.icns",
+      "target": [
+        {
+          "target": "dmg",
+          "arch": "arm64"
+        }
+      ],
+      "extendInfo": {
+        "NSCameraUsageDescription": "Ressenger needs the camera for Messenger video calls.",
+        "NSMicrophoneUsageDescription": "Ressenger needs the microphone for Messenger voice and video calls."
+      }
+    }
+  }
+}
